@@ -9,9 +9,9 @@
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
   "engines": {
-    "node": ">=24.24.0"
+    "node": ">=26.14.0"
   },
-  "packageManager": "pnpm@11.29.1",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "build:hardhat": "hardhat build",
     "build": "pnpm build:hardhat && tsc -p tsconfig.build.json",
@@ -53,7 +53,7 @@
     "@rocketh/deploy": "^0.22.9",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.1.2",
     "chai": "^6.3.0",
     "dotenv": "^18.0.10",
