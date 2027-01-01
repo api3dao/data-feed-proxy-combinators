@@ -54,7 +54,7 @@ importers:
         specifier: ^6.17.0
         version: 6.17.0
       glob:
-        specifier: ^15.0.0
+        specifier: ^15.0.8
         version: 15.0.8
       hardhat:
         specifier: ^3.25.0
